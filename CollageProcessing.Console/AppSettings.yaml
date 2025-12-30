@@ -1,0 +1,33 @@
+# Папка, откуда будут браться исходные файлы (входная директория).
+# Пример (Windows): 'D:\Photos\In'
+InputFolder: 'D:\Photos\In'
+
+# Папка, куда будут сохраняться обработанные файлы (выходная директория).
+# Пример (Windows): 'D:\Photos\Out'
+OutputFolder: 'D:\Photos\Out'
+
+# Удалять ли оригинальный файл после успешной обработки
+IsDeleteFile: true
+
+# Ключ
+Key: 'MjAyNi0wMS0xNnxEZW1v.WU-1qYrgcMlw8RdVoB0JV2XCyyogfeGZzmaNALnUMNo'
+
+# -------------------------
+# Отступы (margin) для частей
+# Формат: Left,Top,Right,Bottom
+# Значения в пикселях
+# -------------------------
+
+# Верхний левый блок
+Margin_TopLeft: 100,100,100,100
+
+# Верхний правый блок
+Margin_TopRight: 0,0,0,0
+
+# Нижний левый блок
+Margin_BottomLeft: 0,0,0,0
+
+# Нижний правый блок
+Margin_BottomRight: 0,0,0,0
+
+
